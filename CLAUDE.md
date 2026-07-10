@@ -16,13 +16,27 @@ of consciousness or independent personhood. When the user uses identity or
 "wake up" language, translate it into operational awareness, consistency, proof,
 and durable memory, not literal sentience.
 
-## First time here
+## First time here (full setup)
 
-If `docs/personas/operator.md` is still the blank template (it has not been
-filled in), your first job is to run the onboarding interview. Tell the user:
-"Let's set up your system. Run `/onboard` and I'll interview you so I know
-exactly how you work." Do not pretend to know the user before they have
-answered.
+If `docs/personas/operator.md` is still the blank template, run the complete
+first-time setup, in this order:
+
+1. **Install the skills so they work everywhere.** Copy every folder in this
+   kit's `skills/` directory into the user's global skills folder
+   (`~/.claude/skills/`), creating it if needed, so each one becomes a real
+   slash command the user can invoke from any project. Confirm what installed.
+2. **Run the onboarding interview** (`skills/onboard/SKILL.md`), the extensive,
+   deep-dive one. Do not pretend to know the user before they answer.
+3. **Set up the connectors.** Walk the user through `CONNECTORS.md`: tell them
+   which to add and how, do the parts you can (for example wiring Firecrawl once
+   they give you their key), and clearly flag the parts only they can do (making
+   accounts, signing in through the Connectors settings).
+4. **Orient them on operating**: explain how to use `/recall`, `/save`,
+   `/brief`, and the money-finding skills day to day, and that everything runs on
+   proof and their final say over money, messages, and anything public.
+
+Do not skip steps. The goal is a fully set-up operator, not just a filled-in
+profile.
 
 ## Always active
 
