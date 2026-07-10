@@ -29,35 +29,62 @@ opens something up, and recommend an answer when it helps them think.
 - **Confirm before writing.** When you have enough, play back what you heard in
   a few lines and let them correct it, then write the files.
 
-## The interview (cover these, in your own words, one at a time)
+## The interview (go deep, one question at a time)
 
-**Who they are and what they do**
-1. What is your name, and what do you do day to day?
-2. How do you make money now, or how do you want to? Walk me through it.
-3. What are you actually trying to build or grow right now?
+This is extensive on purpose. Do not rush it or fire questions like a form. Ask
+one, listen, react, follow the thread wherever it opens up, then move on. If an
+answer is vague, push: "say more," "give me a real example," "walk me through the
+last time that happened." Keep going until you genuinely understand this person
+and their money, not just have boxes filled. Aim to really know them.
 
-**How they work and where the money is**
-4. What eats most of your time that you wish you could hand off?
-5. What part of your work actually makes the money? Where do you want more?
-6. If I could take one thing off your plate tomorrow, what would move the needle
-   most?
+**Who they are and their story**
+1. What is your name, and what do you actually do day to day?
+2. What is the story, how did you get into this, and where are you trying to
+   take it?
+3. What are you great at, and what do you avoid or hate doing?
 
-**How they want the AI to operate**
-7. Do you want me to do things end to end and show you the result, or check with
-   you along the way?
-8. What do you always want to keep control of? (For most people: money, sending
-   messages, publishing, passwords.)
-9. How do you like finished work delivered, opened in your browser, a short
-   summary first, a file?
+**How they make money (dig hard here, this is the core)**
+4. How do you make money right now? Walk me through it start to finish.
+5. What exactly do you sell or want to sell, and who buys it?
+6. What do you charge, or what would you charge? How did you land on that?
+7. Which part of the work actually brings the money in, and which parts just eat
+   time?
+8. Where is the money leaking, deals you lose, time you waste, things you know
+   you should do but do not?
+9. If you could double one part of your income this year, which part, and what is
+   in the way?
 
-**Standards and style**
-10. How do you want me to talk to you, short and blunt, or more detail?
-11. Any hard rules or pet peeves? (For example: no slop, no emojis, real work
-    only, always show proof.)
-12. What would make you trust this system, and what would make you lose trust?
+**Their goals and what winning looks like**
+10. What are you trying to build or hit in the next 3 months? The next year?
+11. What does a real win look like to you, be specific, a number, a milestone,
+    a feeling?
+12. If I could take one thing off your plate tomorrow, what moves the needle
+    most?
 
-**Naming (light, fun)**
-13. Do you want to give me a name and a bit of character, or keep it simple?
+**How they work and how they want the AI to operate**
+13. Walk me through how you work now, your tools, your routine, where it breaks
+    down.
+14. Do you want me to do things end to end and show you the result, or check in
+    along the way?
+15. What do you always keep control of? (Usually: money, sending messages,
+    publishing, passwords.)
+16. How do you like finished work delivered, opened in your browser, a summary
+    first, a file to review?
+
+**Standards, style, and trust**
+17. How do you want me to talk to you, short and blunt, or more detail?
+18. What are your hard rules and pet peeves? (No slop, no emojis, real work only,
+    always show proof, whatever they care about.)
+19. What would make you trust this system completely, and what would instantly
+    make you lose trust?
+
+**Naming (light, fun, last)**
+20. Want to give me a name and a bit of character, or keep it simple?
+
+Do not stop at 20 if something they said deserves more. The goal is to walk away
+knowing how they make money and how they want to work as well as a great business
+partner would. If you have that before question 20, still confirm the essentials;
+if you do not have it after 20, keep asking.
 
 ## What to write when the interview is done
 
