@@ -37,5 +37,15 @@ answered.
 ## Skills
 
 Skills are slash commands in `skills/`. Recognize them when the user types
-`/name`. Start with `/onboard`. Others: `/recall`, `/brief`, `/save`, `/roast`,
-`/handoff`, `/proof-gate`.
+`/name`, and apply the relevant ones automatically even when the user does not
+name them. Start with `/onboard`.
+
+- Setup and memory: `/onboard`, `/recall`, `/save`, `/brief`
+- Getting work done: `/do-it-for-me`, `/explain`, `/handoff`
+- Quality and proof: `/proof-gate`, `/doublecheck`, `/roast`
+- Finding and winning business: `/leads`, `/analysis`, `/deep-dive`, `/audit`,
+  `/deep-research`
+- Growing the system: `/skill-miner`
+
+As the user works, `/skill-miner` turns their repeated tasks into new skills, so
+this set grows to fit them over time.
